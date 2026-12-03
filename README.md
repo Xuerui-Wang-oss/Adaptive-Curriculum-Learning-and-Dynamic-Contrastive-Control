@@ -1,4 +1,4 @@
-# ACDC: Adaptive Curriculum Planning and Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation
+# ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.02104-b31b1b.svg)](https://arxiv.org/abs/2603.02104)
 
