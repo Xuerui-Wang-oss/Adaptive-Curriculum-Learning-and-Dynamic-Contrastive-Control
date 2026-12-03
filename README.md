@@ -1,5 +1,9 @@
 # ACDC: Adaptive Curriculum Planning and Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation
 
+[![arXiv](https://img.shields.io/badge/arXiv-2603.02104-b31b1b.svg)](https://arxiv.org/abs/2603.02104)
+
+**Paper:** [ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation](https://arxiv.org/abs/2603.02104) (arXiv:2603.02104)
+
 ## Requirements
 - python=3.9.21
 - openai-gym
@@ -82,3 +86,17 @@ If you want to run other baseline algorithms for comparison, please refer to the
 - [CHER / HEREBP / HER](https://github.com/mengf1/CHER?tab=readme-ov-file)
 - [DTGSH (Diversity-based HER)](https://github.com/TianhongDai/div-hindsight)
 - [FAHER (Clustering-based HER)](https://github.com/ngng9957/Clustering-based-Failed-Goal-Aware-Hindsight-Experience-Replay.git)
+
+## Citation
+If you find this work useful, please cite:
+```bibtex
+@misc{wang2026acdc,
+  title={ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation},
+  author={Xuerui Wang and Guangyu Ren and Tianhong Dai and Bintao Hu and Shuangyao Huang and Wenzhang Zhang and Hengyan Liu},
+  year={2026},
+  eprint={2603.02104},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2603.02104}
+}
+```
